@@ -2,7 +2,7 @@
 
 I'm **Jeremy Palmerio**, a research software engineer with a background in theoretical physics from the **Maastricht Science Programme** and an MSc in Data Science from the **University of Amsterdam**.
 
-I enjoy building software and data-processing tools for scientific problems. My work has taken me across environmental modelling, particle physics, astronomy, bioacoustics, and wildlife research, and I'm particularly interested in scientific computing and energy applications.
+I enjoy building software and data-processing tools for scientific problems. My work has taken me across environmental modelling, particle physics, astronomy, bioacoustics, and wildlife research.
 
 ## What I work on
 
